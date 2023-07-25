@@ -1,5 +1,5 @@
 # Welcome to the Racing-Multiplayer-GameJam Dev Log!
-Moving dev log from local branch to github to wiki page.
+Moving dev log from local branch to github wiki page.
 
 ##### What Why
 This project started with 4 developers who are eager to learn new area of Unity
