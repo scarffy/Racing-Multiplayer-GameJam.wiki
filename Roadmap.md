@@ -1,8 +1,8 @@
-# Current Roadmap - August 
+# In Progress Roadmap 
 - [ ] Game option/settings UI
 - [ ] Game option/settings logic
 
-# Future Roadmap
+# Planned Roadmap
 - UI
   - [ ] Inside Garage UI
     - [ ] Manage car
@@ -16,3 +16,9 @@
     - [ ] Car
   - [ ] Player Data
   - [ ] Simple Save Load System
+
+Bootstrapper list
+- [ ] Audio Manager
+- [ ] Weather System
+- [ ] Audio Notification
+- [ ] Wallpaper Loader
